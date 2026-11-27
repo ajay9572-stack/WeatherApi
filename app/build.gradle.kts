@@ -10,9 +10,9 @@ android {
     defaultConfig {
         applicationId = "com.example.weatherapi"
         minSdk = 24
-        targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        targetSdk = 35
+        versionCode = 2
+        versionName = "1.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -28,7 +28,6 @@ android {
     }
     buildFeatures{
         viewBinding = true
-        dataBinding = true
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_1_8
@@ -44,16 +43,13 @@ dependencies {
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
     implementation(libs.androidx.activity)
-    implementation(libs.androidx.constraintlayout)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
-    implementation (libs.picasso)
-    // add retrofit d3ependcy
     implementation(libs.retrofit)
-    implementation(libs.kotlinx.serialization.json)
-    //Gson
     implementation (libs.converter.gson)
-    //picasso for loading image in my image view
-    implementation (libs.glide)
+    implementation("com.google.code.gson:gson:2.11.0")
+    implementation(libs.androidx.lifecycle.viewmodel)
+    implementation(libs.androidx.lifecycle.livedata)
+    implementation(libs.kotlinx.coroutines)
 }

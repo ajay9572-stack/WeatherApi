@@ -1,3 +1,9 @@
 <resources>
-    <string name="app_name">WeatherApi</string>
+    <string name="app_name">Atmos Weather</string>
+    <string name="brand">ATMOS</string>
+    <string name="tagline">A little clarity, every day.</string>
+    <string name="unit_c">°C / °F</string>
+    <string name="switch_units">Switch temperature units</string>
+    <string name="search_hint">Find a city…</string>
+    <string name="search_city">Search city</string>
 </resources>
